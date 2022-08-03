@@ -30,8 +30,10 @@ _Fecha de entrega:_ 31 de agosto de 2022.
 
 ### Módulo 5
 - SCRUM:                Crear las historias de usuarios, estimar SP y hs.
-- UML:                  Diseño el diagrama de clases del proyecto. En figma?
+- UML:                  Diseño el diagrama de clases del proyecto.
 - GITHUB:               Subir el diagrama de clases a la wiki.
+
+  Figma: https://www.figma.com/file/drNfEyUFel34IzBKknO8HI/Argentina-Programa---UML-Classes?node-id=0%3A1
 
 ### Módulo 6
 - SCRUM:                Crear las historias de usuarios, estimar SP y hs.
