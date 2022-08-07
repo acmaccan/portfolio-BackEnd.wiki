@@ -33,7 +33,7 @@ _Fecha de entrega:_ 31 de agosto de 2022.
 - UML:                  Diseño el diagrama de clases del proyecto.
 - GITHUB:               Subir el diagrama de clases a la wiki.
 
-  Figma: https://www.figma.com/file/drNfEyUFel34IzBKknO8HI/Argentina-Programa---UML-Classes?node-id=0%3A1
+  Figma: https://www.figma.com/file/BNRANnCZ51mgtBYenSWycX/Portfolio-Classes
 
 ### Módulo 6
 - SCRUM:                Crear las historias de usuarios, estimar SP y hs.
