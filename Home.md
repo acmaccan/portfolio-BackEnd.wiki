@@ -10,7 +10,7 @@ _Fecha de entrega:_ 31 de agosto de 2022.
   Jira: https://acmaccan.atlassian.net/jira/software/projects/APA/boards/7/backlog
 - FIGMA:                Diseñar el prototipo del portfolio.
 
-  Figma: https://www.figma.com/file/wGZzbgwo12vjppGRG50DCN/Portfolio-Argentina-Programa
+  Figma: https://www.figma.com/file/wGZzbgwo12vjppGRG50DCN/Portfolio---Prototype
 - GITHUB:               Crear el repositorio en GitHub. Branch: main.
 
 ### Módulo 2
@@ -33,7 +33,7 @@ _Fecha de entrega:_ 31 de agosto de 2022.
 - UML:                  Diseño el diagrama de clases del proyecto.
 - GITHUB:               Subir el diagrama de clases a la wiki.
 
-  Figma: https://www.figma.com/file/BNRANnCZ51mgtBYenSWycX/Portfolio-Classes
+  Figma: https://www.figma.com/file/VV05XOg1iKAyELhq3YIIaw/Portflio---UML-Classes
 
 ### Módulo 6
 - SCRUM:                Crear las historias de usuarios, estimar SP y hs.
